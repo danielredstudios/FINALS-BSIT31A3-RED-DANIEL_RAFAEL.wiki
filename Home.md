@@ -1,4 +1,3 @@
-Welcome to the FINALS-BSIT31A3-RED-DANIEL_RAFAEL wiki!
 What is "BookSwapHub"?
 Think of it as a website you're building where people can trade their old books with each other.
 
